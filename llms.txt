@@ -7,6 +7,7 @@
 - [Home](https://calabasasgpt.com/): all answers by category, with search.
 - [Advertise](https://calabasasgpt.com/advertise.html): labeled sponsorships for local businesses.
 - [About](https://calabasasgpt.com/about.html): who writes the site and how facts are sourced.
+- [Ask](https://calabasasgpt.com/ask.html): ask any Calabasas question and get a personal answer.
 
 - [What is Calabasas known for?](https://calabasasgpt.com/q-what-is-calabasas-known-for.html): Calabasas is known for The Commons shopping village, its historic Old Town and the Leonis Adobe Museum, the Santa Monica Mountains parkland at its edges, and guard-gated communities such as The Oaks.
 - [Is Calabasas its own city?](https://calabasasgpt.com/q-is-calabasas-its-own-city.html): Yes. Calabasas is an incorporated city in Los Angeles County, founded on April 5, 1991. It covers 13.3 square miles in the hills at the western end of the San Fernando Valley.
@@ -36,6 +37,10 @@
 - [Where do locals shop in Calabasas?](https://calabasasgpt.com/q-where-do-locals-shop-in-calabasas.html): The Commons at Calabasas is the main shopping center. Old Town and the Calabasas Road strip hold local independents, and the Saturday farmers market runs 8 am to 1 pm in Old Town.
 - [What companies are based in Calabasas?](https://calabasasgpt.com/q-companies-based-in-calabasas.html): Two national names keep headquarters in Calabasas: The Cheesecake Factory, at 26901 Malibu Hills Road, and Harbor Freight Tools, the tool retailer with more than 1,600 stores, at Corporate Center Calabasas on Agoura Road.
 - [How do I advertise to Calabasas residents?](https://calabasasgpt.com/q-advertise-in-calabasas.html): One way is this site. Calabasas GPT reaches people actively searching about Calabasas: residents, movers and visitors. Local businesses can sponsor a category or a spotlight page, always clearly labeled.
+- [What are the holiday events in Calabasas in 2026?](https://calabasasgpt.com/q-calabasas-holiday-events-2026.html): Calabasas closes 2026 with a pet photo morning with Santa (Dec 6), a menorah lighting at The Commons (Dec 8) and a holiday character breakfast at the Community Center (Dec 12), with larger light shows minutes away in Westlake Village and Thousand Oaks.
+- [What car dealerships are in Calabasas?](https://calabasasgpt.com/q-car-dealerships-in-calabasas.html): Three dealerships operate in Calabasas: Bob Smith BMW and Mercedes-Benz of Calabasas, the two franchise stores on Calabasas Road, and Calabasas Luxury Motorcars, a pre-owned luxury dealer on Ventura Boulevard.
+- [Where do you buy fine jewelry in Calabasas?](https://calabasasgpt.com/q-jewelry-stores-in-calabasas.html): Two jewelers inside The Commons at Calabasas cover the market: Polacheck's, a luxury watch and jewelry showroom, and Permanently Yours, a permanent-jewelry studio that works by appointment.
+- [Where do people go for a special dinner in Calabasas?](https://calabasasgpt.com/q-fine-dining-in-calabasas.html): Saddle Peak Lodge, a game-focused restaurant in a converted hunting lodge at 419 Cold Canyon Road, is the city's destination table; King's Fish House, Toscanova and Porta Via at The Commons cover upscale nights in the center of town.
 
 ## Contact
 
