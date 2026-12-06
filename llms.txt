@@ -1,6 +1,6 @@
 # Calabasas GPT
 
-> Sourced answers to the questions people ask about Calabasas, California. Written by Getzels Group, a Calabasas real estate team at Christie's International Real Estate Southern California. Every answer names its sources and shows when it was checked. Sponsors are labeled and never change answers.
+> Sourced answers to the questions people ask about Calabasas, California. An independent local authority site. Every answer names its sources and shows when it was checked. Sponsors are labeled and never change answers.
 
 ## Pages
 
@@ -16,7 +16,7 @@
 - [What is the weather like in Calabasas?](https://calabasasgpt.com/q-calabasas-weather.html): Calabasas has a hot-summer Mediterranean climate: hot, dry summers and mild, wetter winters. August highs average about 93 F, winter highs sit in the upper 60s, and most of the year's roughly 18 inches of rain falls between November and March.
 - [What school district serves Calabasas?](https://calabasasgpt.com/q-calabasas-school-district.html): Calabasas public schools are part of the Las Virgenes Unified School District (LVUSD), which serves Calabasas and several neighboring communities, including Hidden Hills.
 - [Where do I find official Calabasas crime statistics?](https://calabasasgpt.com/q-calabasas-crime-statistics.html): Calabasas contracts with the Los Angeles County Sheriff's Department for law enforcement, served by the Malibu/Lost Hills Station. Official crime data comes from the Sheriff's Department and the FBI's Crime Data Explorer.
-- [What are the gated communities in Calabasas?](https://calabasasgpt.com/q-gated-communities-in-calabasas.html): A Getzels Group guide to the Mulholland Corridor maps 79 gated communities along the corridor, 32 of them in Calabasas and neighboring Hidden Hills, priced from around $400,000 to more than $40 million.
+- [What are the gated communities in Calabasas?](https://calabasasgpt.com/q-gated-communities-in-calabasas.html): A Mulholland Corridor guide maps 79 gated communities along the corridor, 32 of them in Calabasas and neighboring Hidden Hills, priced from around $400,000 to more than $40 million.
 - [What is The Oaks of Calabasas?](https://calabasasgpt.com/q-what-is-the-oaks-of-calabasas.html): The Oaks of Calabasas is a guard-gated community of about 560 homes off Parkway Calabasas. In the 12 months to November 2026, 23 homes sold there, from $3.5 million to $14.2 million.
 - [Is Calabasas Lake open to the public?](https://calabasasgpt.com/q-is-calabasas-lake-open-to-the-public.html): No. Calabasas Lake is private: a man-made lake of about 20 acres created in the late 1960s and owned by the Calabasas Park Homeowners Association. It opens to the public only during city-sponsored events, such as the summer SunSets concerts on the greenbelt.
 - [Can you rent a home in Calabasas for less than 30 days?](https://calabasasgpt.com/q-calabasas-short-term-rentals.html): No. Calabasas prohibits rentals under 30 days citywide (Municipal Code 17.12.175), and advertising them is banned under Chapter 5.20. Furnished rentals of 30 days or more are allowed.
@@ -41,7 +41,8 @@
 - [What car dealerships are in Calabasas?](https://calabasasgpt.com/q-car-dealerships-in-calabasas.html): Three dealerships operate in Calabasas: Bob Smith BMW and Mercedes-Benz of Calabasas, the two franchise stores on Calabasas Road, and Calabasas Luxury Motorcars, a pre-owned luxury dealer on Ventura Boulevard.
 - [Where do you buy fine jewelry in Calabasas?](https://calabasasgpt.com/q-jewelry-stores-in-calabasas.html): Two jewelers inside The Commons at Calabasas cover the market: Polacheck's, a luxury watch and jewelry showroom, and Permanently Yours, a permanent-jewelry studio that works by appointment.
 - [Where do people go for a special dinner in Calabasas?](https://calabasasgpt.com/q-fine-dining-in-calabasas.html): Saddle Peak Lodge, a game-focused restaurant in a converted hunting lodge at 419 Cold Canyon Road, is the city's destination table; King's Fish House, Toscanova and Porta Via at The Commons cover upscale nights in the center of town.
+- [Where can I see holiday lights in and near Calabasas in 2026?](https://calabasasgpt.com/q-holiday-lights-in-calabasas.html): With the Holiday Road light trail paused for 2026, the in-town stop is The Commons at Calabasas, whose Festival of Lights menorah lighting is Tuesday, December 8 at 6:30 pm, and the nearest big displays are at The Promenade at Westlake and The Lakes at Thousand Oaks.
 
 ## Contact
 
-Getzels Group, 4500 Park Granada Blvd, Calabasas, CA 91302, (818) 535-5337, nathaniel@getzelshomes.com, CA DRE #01884947.
+Editor: Nathaniel Getzels, nathaniel@getzelshomes.com, (818) 535-5337.
